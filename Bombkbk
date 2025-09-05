@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W.M. EXPORT 2010 (THAILAND) CO.,LTD. - ผู้เชี่ยวชาญด้านรีไซเคิลพลาสติก</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Sarabun', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #059669 0%, #10b981 50%, #34d399 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .scroll-smooth { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-xl font-bold text-green-600">W.M. EXPORT 2010</h1>
+                        <p class="text-xs text-gray-600">THAILAND CO.,LTD.</p>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">หน้าแรก</a>
+                        <a href="#services" class="text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">บริการ</a>
+                        <a href="#process" class="text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">กระบวนการ</a>
+                        <a href="#contact" class="text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">ติดต่อ</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-green-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-green-600">หน้าแรก</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:text-green-600">บริการ</a>
+                <a href="#process" class="block px-3 py-2 text-gray-700 hover:text-green-600">กระบวนการ</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-green-600">ติดต่อ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-16 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+                    ผู้เชี่ยวชาญด้าน<br>
+                    <span class="text-green-200">รีไซเคิลพลาสติก</span>
+                </h1>
+                <p class="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
+                    มากกว่า 15 ปีของประสบการณ์ในการจัดการของเสีย เพื่อสิ่งแวดล้อมที่ยั่งยืน Zero Waste 100%
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#services" class="bg-white text-green-600 px-8 py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors">
+                        ดูบริการของเรา
+                    </a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-green-600 transition-colors">
+                        ติดต่อเรา
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">เกี่ยวกับเรา</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">W.M. EXPORT 2010 (THAILAND) CO.,LTD.</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        เป็นโรงงานผู้เชี่ยวชาญด้านการรับซื้อพลาสติกรีไซเคิล เศษวัสดุเหลือใช้ และเศษพลาสติกทุกชนิดจากโรงงานอุตสาหกรรม โดยมีประสบการณ์ด้านการจัดการของเสียมากกว่า 15 ปี
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        เราให้บริการแบบครบวงจรและถูกต้องตามมาตรฐานสากล เพื่อนำของเสียกลับมาใช้ใหม่ 100% (Zero Waste) โดยคำนึงถึงสิ่งแวดล้อมเป็นสำคัญ
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600">15+</div>
+                            <div class="text-gray-600">ปีประสบการณ์</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600">100%</div>
+                            <div class="text-gray-600">Zero Waste</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-green-50 p-8 rounded-2xl">
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-green-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                            <svg class="w-16 h-16 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M4 2a2 2 0 00-2 2v11a3 3 0 106 0V4a2 2 0 00-2-2H4zm1 14a1 1 0 100-2 1 1 0 000 2zm5-1.757l4.9-4.9a2 2 0 000-2.828L13.485 5.1a2 2 0 00-2.828 0L10 5.757v8.486zM16 18H9.071l6-6H16a2 2 0 012 2v2a2 2 0 01-2 2z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">มาตรฐานสากล</h4>
+                        <p class="text-gray-600">ได้รับใบอนุญาตโรงงานประเภท 105 และ 106 อย่างถูกต้องตามกฎหมาย</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">บริการของเรา</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">เราให้บริการรับซื้อและจัดการของเสียแบบครบวงจร</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">รับซื้อเศษพลาสติกและสแครป</h3>
+                    <p class="text-gray-600 mb-6">
+                        รับซื้อพลาสติกทุกชนิดที่เหลือใช้จากกระบวนการผลิต ไม่ว่าจะเป็นเศษพลาสติก ชิ้นส่วนพลาสติก หรืองาน NG
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                            กระบวนการคัดแยกอย่างละเอียด
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                            บดย่อยและหลอมเพื่อใช้ใหม่
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mr-3"></span>
+                            รีไซเคิล 100% ไม่เหลือทิ้ง
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 7a1 1 0 011 1v3a1 1 0 11-2 0v-3a1 1 0 011-1zm-3 3a1 1 0 100 2h.01a1 1 0 100-2H10zm-4 1a1 1 0 011-1h.01a1 1 0 110 2H7a1 1 0 01-1-1zm1-4a1 1 0 100 2h.01a1 1 0 100-2H7zm2 0a1 1 0 100 2h.01a1 1 0 100-2H9zm2 0a1 1 0 100 2h.01a1 1 0 100-2H11z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">รับซื้อเศษโลหะและอิเล็กทรอนิกส์</h3>
+                    <p class="text-gray-600 mb-6">
+                        รับซื้อเศษโลหะมีค่าและชิ้นส่วนอิเล็กทรอนิกส์ทุกประเภทจากโรงงานอุตสาหกรรม
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                            แผงวงจรอิเล็กทรอนิกส์
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                            ทองแดง ดีบุก ซิงค์ สายไฟ
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                            อุปกรณ์ไฟฟ้า IC ทุกประเภท
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">ข้อดีของการใช้บริการกับเรา</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-green-50 p-8 rounded-2xl">
+                    <div class="w-20 h-20 bg-green-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">ช่วยลดปัญหาขยะพลาสติก</h3>
+                    <p class="text-gray-600">
+                        พลาสติกใช้เวลาหลายร้อยปีในการย่อยสลาย การรีไซเคิลช่วยลดปริมาณขยะและมลพิษต่อสิ่งแวดล้อม
+                    </p>
+                </div>
+                <div class="text-center card-hover bg-blue-50 p-8 rounded-2xl">
+                    <div class="w-20 h-20 bg-blue-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">ส่งเสริมความเข้าใจเรื่องสิ่งแวดล้อม</h3>
+                    <p class="text-gray-600">
+                        ปลูกฝังจิตสำนึกให้ผู้คนในสังคมเห็นคุณค่าของการใช้ทรัพยากรอย่างคุ้มค่า
+                    </p>
+                </div>
+                <div class="text-center card-hover bg-purple-50 p-8 rounded-2xl">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">สร้างเศรษฐกิจหมุนเวียน</h3>
+                    <p class="text-gray-600">
+                        ส่งเสริมเศรษฐกิจหมุนเวียน (Circular Economy) ซึ่งนำทรัพยากรกลับมาใช้ให้เกิดประโยชน์สูงสุด
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">กระบวนการทำงานของเรา</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">กระบวนการที่ได้รับการออกแบบมาอย่างมีประสิทธิภาพ เพื่อการรีไซเคิลที่ยั่งยืน</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="relative">
+                        <div class="w-24 h-24 bg-green-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                            <span class="text-2xl font-bold text-white">1</span>
+                        </div>
+                        <div class="hidden md:block absolute top-12 left-full w-full h-0.5 bg-green-200 -translate-y-0.5"></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">คัดแยก</h3>
+                    <p class="text-gray-600">
+                        คัดแยกพลาสติกที่รับมาจากโรงงานอุตสาหกรรมตามประเภท สี และความสะอาด เพื่อเตรียมพร้อมสำหรับการรีไซเคิล
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="relative">
+                        <div class="w-24 h-24 bg-blue-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                            <span class="text-2xl font-bold text-white">2</span>
+                        </div>
+                        <div class="hidden md:block absolute top-12 left-full w-full h-0.5 bg-blue-200 -translate-y-0.5"></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">บดย่อย</h3>
+                    <p class="text-gray-600">
+                        นำชิ้นส่วนและเศษพลาสติกมาบดให้เป็นชิ้นเล็กๆ เพื่อให้ง่ายต่อการขนส่งและหลอม
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-purple-500 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">หลอม</h3>
+                    <p class="text-gray-600">
+                        นำพลาสติกที่บดแล้วไปหลอมรวมกัน โดยอุณหภูมิและระยะเวลาจะแตกต่างกันไปตามชนิดของพลาสติก
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plastic Types Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">ประเภทพลาสติกที่เรารับซื้อ</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">1</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">PET</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">Polyethylene terephthalate</p>
+                    <p class="text-gray-700">ขวดน้ำอัดลม, ขวดน้ำดื่ม</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">2</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">HDPE</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">High-density polyethylene</p>
+                    <p class="text-gray-700">ขวดนม, ถุงพลาสติก</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">3</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">PVC</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">Polyvinyl chloride</p>
+                    <p class="text-gray-700">ท่อประปา, สายไฟ</p>
+                </div>
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">4</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">LDPE</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">Low-density polyethylene</p>
+                    <p class="text-gray-700">ถุงพลาสติก, ฟิล์มห่ออาหาร</p>
+                </div>
+                <div class="bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">5</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">PP</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">Polypropylene</p>
+                    <p class="text-gray-700">กล่องอาหาร, ฝาขวด</p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gray-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">+</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">อื่นๆ</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">Other plastics</p>
+                    <p class="text-gray-700">พลาสติกประเภทอื่นๆ ตามความต้องการของตลาด</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="py-20 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">จุดเด่นของ W.M. EXPORT 2010</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">การจัดการของเสียอย่างยั่งยืน</h3>
+                    <p class="text-gray-600">มุ่งมั่นนำพลาสติกและเศษวัสดุไปรีไซเคิลเพื่อใช้ใหม่ 100% โดยคำนึงถึงสิ่งแวดล้อม</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">ได้รับใบอนุญาตอย่างถูกต้อง</h3>
+                    <p class="text-gray-600">ได้รับใบอนุญาตโรงงานประเภท 105 และ 106 อย่างถูกต้องตามกฎหมาย</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">รับจัดการของเสียได้ทุกประเภท</h3>
+                    <p class="text-gray-600">สามารถจัดการของเสียได้ทั้งแบบ BOI และ NON-BOI</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 2L3 7v11a1 1 0 001 1h12a1 1 0 001-1V7l-7-5zM6 9.5a.5.5 0 01.5-.5h7a.5.5 0 01.5.5v1a.5.5 0 01-.5.5h-7a.5.5 0 01-.5-.5v-1z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">ได้รับใบประกาศนียบัตรรับรอง</h3>
+                    <p class="text-gray-600">ได้รับใบประกาศนียบัตรด้านการบริหารจัดการสิ่งแวดล้อมที่ยั่งยืนจากกระทรวงอุตสาหกรรม</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">มีทีมงานผู้เชี่ยวชาญ</h3>
+                    <p class="text-gray-600">ทีมงานมืออาชีพมากประสบการณ์คอยให้คำปรึกษาและคำแนะนำแบบครบวงจร</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">ติดต่อเรา</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto mb-6"></div>
+                <p class="text-gray-300 max-w-2xl mx-auto">พร้อมให้คำปรึกษาและบริการด้านการจัดการของเสียแบบครบวงจร</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-8">ข้อมูลการติดต่อ</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">ที่อยู่</h4>
+                                <p class="text-gray-300">นิคมอุตสาหกรรมนวนคร เขตปลอดอากร 101/117 หมู่ที่ 20<br>ตำบลคลองหนึ่ง อำเภอคลองหลวง จังหวัดปทุมธานี 12120</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">เบอร์โทร</h4>
+                                <p class="text-gray-300">02-9099628, 081-9345013,<br>092-6960001, 092-6960002</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">อีเมล</h4>
+                                <p class="text-gray-300">wm-export2010@hotmail.co.th</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-8">ส่งข้อความถึงเรา</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">ชื่อ-นามสกุล</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-white" placeholder="กรุณากรอกชื่อ-นามสกุล">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">บริษัท</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-white" placeholder="ชื่อบริษัท">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">เบอร์โทรศัพท์</label>
+                            <input type="tel" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-white" placeholder="เบอร์โทรศัพท์">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">ข้อความ</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-white" placeholder="รายละเอียดที่ต้องการสอบถาม"></textarea>
+                        </div>
+                        <button type="button" onclick="showContactDemo()" class="w-full bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors">
+                            ส่งข้อความ
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">W.M. EXPORT 2010 (THAILAND) CO.,LTD.</h3>
+                    <p class="mb-4">ผู้เชี่ยวชาญด้านการรับซื้อพลาสติกรีไซเคิล เศษวัสดุเหลือใช้ และเศษพลาสติกทุกชนิดจากโรงงานอุตสาหกรรม</p>
+                    <p class="text-sm">มากกว่า 15 ปีของประสบการณ์</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">บริการของเรา</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="hover:text-white transition-colors">รับซื้อเศษพลาสติก</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">รับซื้อเศษโลหะ</a></li>
+                        <li><a href="#process" class="hover:text-white transition-colors">กระบวนการรีไซเคิล</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">ติดต่อ</h4>
+                    <ul class="space-y-2">
+                        <li>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                                </svg>
+                                <a href="#contact" class="hover:text-white transition-colors">ที่อยู่บริษัท</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                                </svg>
+                                <a href="#contact" class="hover:text-white transition-colors">โทรศัพท์</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                                </svg>
+                                <a href="#contact" class="hover:text-white transition-colors">อีเมล</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+                &copy; 2024 W.M. EXPORT 2010 (THAILAND) CO.,LTD. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Demo function for form submission
+        function showContactDemo() {
+            const contactSection = document.getElementById('contact');
+            const form = contactSection.querySelector('form');
+            const message = document.createElement('div');
+            message.textContent = 'ขอบคุณสำหรับข้อความของคุณ! เราจะติดต่อกลับโดยเร็วที่สุด';
+            message.className = 'bg-green-500 text-white p-4 rounded-lg mt-4 text-center';
+            form.parentNode.insertBefore(message, form.nextSibling);
+            
+            setTimeout(() => {
+                message.remove();
+            }, 5000);
+        }
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
